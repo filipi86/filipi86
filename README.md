@@ -21,7 +21,6 @@
 
 I'm a **Senior Threat & Security Researcher** and **CyberSecurity Advocate** focused on Red Team operations, Adversary Emulation, and Breach & Attack Simulation.
 
-- 🔴 **Head of Technical Advocacy @ [SCYTHE](https://scythe.io)** — LATAM & EMEA
 - 🕵️ **Founder & Investor @ [CROSS-INTEL](https://cross-intel.com)** — GTM Company and Managed Adversary Emulation Services
 - 🇵🇹 **BSides Porto Organizer** @ [BSides Porto 🇵🇹](https://bsidesporto.org) - BSides Porto
 - 🏴 **Red Team Village Director @ [DEF CON](https://redteamvillage.io)** - Red Team Village 
